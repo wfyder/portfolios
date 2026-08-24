@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marjorie Cardoso — Manicure Tradicional & Técnica em Podologia</title>
+  <meta name="description"
+    content="Sou Manicure tradicional, faço cutilagem e esmaltação em pés e mãos de maneira impecável, promovo saúde e bem-estar. Embelezamento de unhas e podologia.">
+
+  <!-- Favicon / Ícone do Site -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="shortcut icon" href="favicon.svg">
+
+  <!-- Google Fonts (Fraunces, DM Sans, DM Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap">
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       TELA DE LOADING (PRELOADER ESTRELA LINOCUT)
+       ========================================================================== -->
+  <div id="preloader" class="preloader" aria-hidden="false">
+    <div class="preloader-content">
+      <div class="preloader-star-box">
+        <svg class="preloader-star-svg" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+          <g class="star-linocut">
+            <!-- Corpo Principal da Estrela Xilogravura -->
+            <path class="star-body" d="
+              M 498,62 
+              L 578,318 
+              L 824,172 
+              L 682,418 
+              L 948,498 
+              L 684,582 
+              L 832,834 
+              L 580,676 
+              L 502,938 
+              L 432,674 
+              L 166,836 
+              L 316,580 
+              L 50,504 
+              L 318,416 
+              L 182,170 
+              L 428,320 
+              Z
+            " />
+
+            <!-- Texturas e Linhas Paralelas nas Bordas -->
+            <g class="star-chatter" fill="none" stroke-linecap="round">
+              <path d="M 474,136 L 434,318" stroke-width="6" />
+              <path d="M 524,138 L 572,306" stroke-width="5" />
+              <path d="M 618,290 L 802,184" stroke-width="5" />
+              <path d="M 700,402 L 814,212" stroke-width="6" />
+              <path d="M 708,446 L 924,480" stroke-width="6" />
+              <path d="M 700,600 L 816,804" stroke-width="6" />
+              <path d="M 522,900 L 568,696" stroke-width="6" />
+              <path d="M 300,598 L 188,810" stroke-width="6" />
+              <path d="M 292,558 L 74,520" stroke-width="6" />
+              <path d="M 300,400 L 196,192" stroke-width="6" />
+            </g>
+
+            <!-- Pingos de Tinta -->
+            <g class="star-dots">
+              <circle cx="420" cy="700" r="3" />
+              <circle cx="585" cy="305" r="2.5" />
+              <circle cx="160" cy="845" r="2" />
+              <circle cx="835" cy="165" r="2.5" />
+              <circle cx="955" cy="505" r="3" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="preloader-brand-name">
+        <span class="preloader-name">Marjorie <span>Cardoso</span></span>
+        <span class="preloader-sub">Manicure & Téc. em Podologia</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       CABECALHO & NAVEGACAO
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo" aria-label="Marjorie Cardoso">
+        <div class="logo-badge">MC</div>
+        <div class="logo-text">
+          <span class="logo-name">Marjorie <span>Cardoso</span></span>
+          <span class="logo-sub">Manicure & Podologia</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li class="nav-mobile-action">
+            <button class="btn-primary" onclick="sendWhatsAppMessage('Agendamento Geral')">
+              <span>Agendar Atendimento</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-header" onclick="sendWhatsAppMessage('Consulta de Horários')">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2z" />
+          </svg>
+          <span class="btn-header-label">Agendar</span>
+        </button>
+
+        <div class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badges">
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Manicure Tradicional</span>
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Cutilagem Impecável</span>
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Téc. em Podologia</span>
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Atendimento a Domicílio</span>
+        </div>
+
+        <h1 class="hero-title">
+          Promovendo a saúde e a beleza impecável de <em>pés e mãos</em>.
+        </h1>
+
+        <p class="hero-description">
+          Sou Manicure tradicional e Técnica em Podologia, com cutilagem e esmaltação impecáveis em pés e mãos. Promovo saúde, conforto e bem-estar em estúdio e também com <strong>atendimento a domicílio</strong> no conforto do seu lar.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="sendWhatsAppMessage('Atendimento Inicial')">
+            <span>Iniciar Agendamento</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <a href="#servicos" class="btn-secondary">Conhecer Serviços</a>
+        </div>
+      </div>
+
+      <!-- Visual Principal com Stamp Rotativo -->
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="media/hero_marjorie_front.jpg" alt="Marjorie Cardoso - Manicure Tradicional & Téc. em Podologia"
+            loading="eager">
+        </div>
+
+        <!-- Stamp Rotativo Editorial -->
+        <div class="hero-stamp">
+          <svg class="stamp-svg" viewBox="0 0 160 160">
+            <path id="textPath" d="M 80, 80 m -60, 0 a 60,60 0 1,1 120,0 a 60,60 0 1,1 -120,0" fill="none" />
+            <text font-size="10" font-family="'DM Sans', sans-serif" font-weight="600" fill="#2C1A11"
+              letter-spacing="3.2">
+              <textPath href="#textPath">
+                • MARJORIE CARDOSO • SAÚDE &amp; BEM-ESTAR
+              </textPath>
+            </text>
+          </svg>
+          <div class="stamp-center">MC</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MARQUEE CONTÍNUO (LETREIRO DESLIZANTE)
+       ========================================================================== -->
+  <div class="marquee-container" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span>CUTILAGEM IMPECÁVEL</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>ATENDIMENTO A DOMICÍLIO</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>ESMALTAÇÃO TRADICIONAL</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>TÉCNICA EM PODOLOGIA</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>SAÚDE PLANTAR &amp; BEM-ESTAR</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>EMBELEZAMENTO DE UNHAS</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>ATENDIMENTO EXCLUSIVO</span><span class="dot">★</span></div>
+
+      <!-- Duplicate for infinite seamless scroll -->
+      <div class="marquee-item"><span>CUTILAGEM IMPECÁVEL</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>ATENDIMENTO A DOMICÍLIO</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>ESMALTAÇÃO TRADICIONAL</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>TÉCNICA EM PODOLOGIA</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>SAÚDE PLANTAR &amp; BEM-ESTAR</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>EMBELEZAMENTO DE UNHAS</span><span class="dot">★</span></div>
+      <div class="marquee-item"><span>ATENDIMENTO EXCLUSIVO</span><span class="dot">★</span></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SECAO 01: SOBRE MIM
+       ========================================================================== -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-kicker">01 <span></span> SOBRE MARJORIE CARDOSO</span>
+          <h2 class="section-title">
+            Cuidado dedicado, <em>precisão artesanal</em> e saúde para suas unhas.
+          </h2>
+          <p>
+            Sou Manicure tradicional e Técnica em Podologia. Faço cutilagem e esmaltação em pés e mãos de maneira
+            impecável, promovendo saúde, higiene e bem-estar em estúdio e na comodidade do seu lar.
+          </p>
+          <p>
+            Meu trabalho alia a estética das unhas ao cuidado preventivo da saúde plantar, utilizando técnicas seguras,
+            biossegurança rigorosa e a facilidade do atendimento a domicílio para seu total conforto.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h3 class="pillar-title">Cutilagem Impecável</h3>
+              <p class="pillar-desc">Acabamento suave, limpo e uniforme sem machucar as cutículas.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h3 class="pillar-title">Biossegurança</h3>
+              <p class="pillar-desc">Instrumentais esterilizados em autoclave e itens 100% descartáveis.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h3 class="pillar-title">Podologia</h3>
+              <p class="pillar-desc">Visão preventiva para o conforto e saúde integral dos seus pés.</p>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-num">04</span>
+              <h3 class="pillar-title">Atendimento a Domicílio</h3>
+              <p class="pillar-desc">Praticidade e biossegurança levadas diretamente até a sua residência.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-card">
+          <img src="media/WhatsApp Image 2026-08-06 at 06.24.10.jpeg"
+            alt="Marjorie Cardoso - Técnica em Podologia em Atendimento" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 02: SERVIÇOS EXCLUSIVOS
+       ========================================================================== -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <span class="section-kicker">02 <span></span> SERVIÇOS &amp; ESPECIALIDADES</span>
+      <h2 class="section-title">
+        Procedimentos que unem <em>estética impecável</em> e bem-estar.
+      </h2>
+
+      <div class="services-list">
+        <!-- Serviço 1 -->
+        <div class="service-item">
+          <div class="service-num">01</div>
+          <div class="service-info">
+            <h3 class="service-title">Manicure Tradicional Impecável</h3>
+            <p class="service-desc">Cutilagem precisa e artesanal, lixamento anatômico, tratamento de cutículas e
+              esmaltação clássica de longa duração para mãos elegantes.</p>
+          </div>
+          <div class="service-action">
+            <button class="btn-service" onclick="sendWhatsAppMessage('Manicure Tradicional')">
+              <span>Agendar Serviço</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Serviço 2 -->
+        <div class="service-item">
+          <div class="service-num">02</div>
+          <div class="service-info">
+            <h3 class="service-title">Pedicure Completa &amp; Higienização</h3>
+            <p class="service-desc">Cuidado aprofundado dos pés com cutilagem delicada, alisamento de asperezas, limpeza
+              das unhas e esmaltação perfeita.</p>
+          </div>
+          <div class="service-action">
+            <button class="btn-service" onclick="sendWhatsAppMessage('Pedicure Completa')">
+              <span>Agendar Serviço</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Serviço 3 -->
+        <div class="service-item">
+          <div class="service-num">03</div>
+          <div class="service-info">
+            <h3 class="service-title">Cuidados em Podologia</h3>
+            <p class="service-desc">Avaliação profilática e preventiva dos pés, cuidados voltados à saúde plantar,
+              desobstrução delicada de unhas e conforto para a caminhada.</p>
+          </div>
+          <div class="service-action">
+            <button class="btn-service" onclick="sendWhatsAppMessage('Cuidados de Podologia')">
+              <span>Agendar Serviço</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Serviço 4 -->
+        <div class="service-item">
+          <div class="service-num">04</div>
+          <div class="service-info">
+            <h3 class="service-title">Spa dos Pés &amp; Mãos com Esfoliação</h3>
+            <p class="service-desc">Protocolo de renovação da pele com esfoliação suave, hidratação profunda e massagem
+              relaxante para o alívio imediato do estresse diário.</p>
+          </div>
+          <div class="service-action">
+            <button class="btn-service" onclick="sendWhatsAppMessage('Spa dos Pés e Mãos')">
+              <span>Agendar Serviço</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Serviço 5 -->
+        <div class="service-item">
+          <div class="service-num">05</div>
+          <div class="service-info">
+            <h3 class="service-title">Combo Embelezamento Total (Pés &amp; Mãos)</h3>
+            <p class="service-desc">Atendimento integrado de manicure e pedicure tradicional com esmaltação harmonizada
+              e protocolo de bem-estar completo.</p>
+          </div>
+          <div class="service-action">
+            <button class="btn-service" onclick="sendWhatsAppMessage('Combo Mãos e Pés')">
+              <span>Agendar Serviço</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Serviço 6 -->
+        <div class="service-item">
+          <div class="service-num">06</div>
+          <div class="service-info">
+            <h3 class="service-title">Atendimento VIP a Domicílio</h3>
+            <p class="service-desc">Toda a experiência, biossegurança rigorosa e cuidado do estúdio levados diretamente para a sua residência com total comodidade.</p>
+          </div>
+          <div class="service-action">
+            <button class="btn-service" onclick="sendWhatsAppMessage('Atendimento VIP a Domicilio')">
+              <span>Agendar a Domicílio</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 03: GALERIA DE TRABALHOS
+       ========================================================================== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <span class="section-kicker">03 <span></span> GALERIA DE RESULTADOS</span>
+      <h2 class="section-title">
+        Registros de um trabalho feito com <em>carinho e precisão</em>.
+      </h2>
+
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.26.03.jpeg" alt="Manicure Tradicional e Acabamento Fino"
+            loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Manicure Tradicional</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.26.03 (1).jpeg"
+            alt="Embelezamento de Unhas e Cuidados Especiais" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Embelezamento Fino</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.26.04.jpeg" alt="Cutilagem Fina e Alinhada" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Cutilagem Fina</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.30.24.jpeg" alt="Cuidados e Saúde Plantar em Podologia"
+            loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Saúde Plantar</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.30.25.jpeg" alt="Pedicure Completa e Higienização"
+            loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Pedicure Completa</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.30.25 (1).jpeg" alt="Atendimento com Biossegurança"
+            loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Biossegurança</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="gallery-item">
+          <img src="media/WhatsApp Image 2026-08-05 at 06.30.25 (2).jpeg" alt="Estética de Unhas e Design Elegante"
+            loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Estética &amp; Elegância</span>
+            <div class="gallery-icon-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 04: DIFERENCIAIS (BLOCO EM FUNDO INVERSO MARROM PROFUNDO)
+       ========================================================================== -->
+  <div class="container">
+    <section class="inverse-section" id="diferenciais">
+      <div class="inverse-grid">
+        <div class="inverse-content">
+          <span class="section-kicker">04 <span></span> METODOLOGIA &amp; DIFERENCIAIS</span>
+          <h2 class="inverse-title">
+            Por que confiar o seu cuidado a <em>Marjorie Cardoso</em>?
+          </h2>
+          <p class="inverse-desc">
+            Cada atendimento é realizado de forma calma e minuciosa, respeitando a anatomia natural de suas unhas e
+            pele, garantindo bem-estar, biossegurança máxima e elegância duradoura.
+          </p>
+        </div>
+
+        <div class="inverse-steps">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <div class="step-info">
+              <h3 class="step-heading">Biossegurança e Esterilização em Autoclave</h3>
+              <p class="step-text">Materiais higienizados e esterilizados individualmente em autoclave, além de insumos
+                descartáveis para proteção total da sua saúde.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <div class="step-info">
+              <h3 class="step-heading">Cutilagem Tradicional sem Agressão</h3>
+              <p class="step-text">Técnica detalhada para cutículas perfeitamente alinhadas e limpas sem machucar os
+                dedos ou provocar ferimentos.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <div class="step-info">
+              <h3 class="step-heading">Foco Integrativo na Saúde dos Pés</h3>
+              <p class="step-text">Conhecimentos técnicos de podologia aplicados para prevenção de desconfortos,
+                renovação plantar e promoção contínua do bem-estar.</p>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">04</span>
+            <div class="step-info">
+              <h3 class="step-heading">Atendimento a Domicílio Personalizado</h3>
+              <p class="step-text">Comodidade de receber atendimento profissional, seguro e esterilizado diretamente no conforto e na privacidade do seu lar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==========================================================================
+       SECAO 05: CONTATO & AGENDAMENTO
+       ========================================================================== -->
+  <section class="contact" id="contato">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-info">
+          <span class="section-kicker">05 <span></span> CONTATO &amp; AGENDAMENTOS</span>
+          <h2 class="section-title">
+            Agende o seu horário com a <em>Marjorie Cardoso</em>.
+          </h2>
+          <p style="color: var(--color-text-muted); font-size: 15px;">
+            Entre em contato direto pelo WhatsApp para agendar seu procedimento de manicure, pedicure ou podologia — em estúdio ou com <strong>atendimento a domicílio</strong>.
+          </p>
+
+          <div class="contact-channels">
+            <!-- WhatsApp Link -->
+            <a href="https://wa.me/5571986184948" target="_blank" class="channel-btn"
+              aria-label="Enviar mensagem no WhatsApp">
+              <div class="channel-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2z" />
+                </svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">WhatsApp Direto</span>
+                <span class="channel-val">(71) 98618-4948</span>
+              </div>
+            </a>
+
+            <!-- Instagram Link -->
+            <a href="https://instagram.com/marjorie.cardoso.s" target="_blank" class="channel-btn"
+              aria-label="Perfil no Instagram">
+              <div class="channel-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">Instagram Oficial</span>
+                <span class="channel-val">Marjorie Cardoso.s</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-preview-card">
+          <img src="media/contact_nails_full.jpg?v=5"
+            alt="Marjorie Cardoso - Agendamentos e Atendimento" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LIGHTBOX MODAL (GALERIA)
+       ========================================================================== -->
+  <div class="lightbox" id="lightboxModal" role="dialog" aria-label="Visualizador de Fotos">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar galeria">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">&#10094;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Próxima foto">&#10095;</button>
+
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Ampliação da imagem da galeria">
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       RODAPE (FOOTER)
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          Marjorie <span>Cardoso</span>
+        </div>
+
+        <a href="#inicio" class="back-to-top">
+          <span>Voltar ao topo</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Marjorie Cardoso. Todos os direitos reservados. Manicure Tradicional &amp; Técnica em Podologia.
+        </p>
+        <p>Instagram: Marjorie Cardoso.s (@marjorie.cardoso.s) | WhatsApp: (71) 98618-4948</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Principal -->
+  <script src="script.js"></script>
+</body>
+
+</html>

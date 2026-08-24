@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <defs>
+    <!-- Seamless Interlocking Monogram Tile (NL Crest - Light Theme) -->
+    <g id="nl-tile-light">
+      <path d="M35,6 Q52,24 52,48 Q52,72 35,90 Q18,72 18,48 Q18,24 35,6 Z" fill="none" stroke="rgba(199, 108, 0, 0.12)" stroke-width="1.2"/>
+      <path d="M25,68 L25,32 C25,26 28,22 33,22 C38,22 42,28 42,36 L42,60 C42,68 46,74 51,74 C55,74 58,70 58,64" fill="none" stroke="rgba(199, 108, 0, 0.16)" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M25,34 Q34,54 44,68" fill="none" stroke="rgba(199, 108, 0, 0.22)" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M19,54 C19,40 29,30 40,30 C50,30 56,38 56,48 C56,62 44,74 28,74 C20,74 16,70 16,64 C16,56 24,48 37,48 C48,48 57,56 57,64" fill="none" stroke="rgba(199, 108, 0, 0.14)" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="25" cy="24" r="2" fill="rgba(199, 108, 0, 0.2)"/>
+      <circle cx="58" cy="62" r="2" fill="rgba(199, 108, 0, 0.2)"/>
+    </g>
+  </defs>
+
+  <g>
+    <use href="#nl-tile-light" x="0" y="0"/>
+    <use href="#nl-tile-light" x="70" y="0"/>
+    <use href="#nl-tile-light" x="-35" y="70"/>
+    <use href="#nl-tile-light" x="35" y="70"/>
+    <use href="#nl-tile-light" x="105" y="70"/>
+    <use href="#nl-tile-light" x="0" y="140"/>
+    <use href="#nl-tile-light" x="70" y="140"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <!-- Large Organic Botanical Leaf for Dark Section -->
+  <path d="M300 40C420 140 520 280 480 440C440 540 330 570 300 570C270 570 160 540 120 440C80 280 180 140 300 40Z" fill="url(#leaf-dark-grad)" stroke="rgba(251, 194, 27, 0.35)" stroke-width="3"/>
+  <path d="M300 40C295 200 300 400 300 570" stroke="rgba(251, 194, 27, 0.45)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Secondary Veins -->
+  <path d="M300 160C340 140 400 135 430 145" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 160C260 140 200 135 170 145" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 250C360 220 430 225 465 240" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 250C240 220 170 225 135 240" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 340C370 310 445 320 475 345" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 340C230 310 155 320 125 345" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 430C360 410 420 425 445 450" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M300 430C240 410 180 425 155 450" stroke="rgba(251, 194, 27, 0.3)" stroke-width="2.5" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="leaf-dark-grad" x1="300" y1="40" x2="300" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBC21B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#EE9100" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,89 @@
+/* --------------------------------------------------
+   EXACT LINOCUT 8-POINTED STAR BRAND LOADER
+-------------------------------------------------- */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* Warm off-white / portfolio cream background */
+  background-color: #FAF7F5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Fullscreen Centered Container */
+.loader-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+/* Star Box & Continuous 360 Rotation */
+.star-box {
+  width: 240px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Rotation animation around center point */
+  animation: rotateStar 4s linear infinite;
+  transform-origin: center center;
+}
+
+.star-svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 360 Degree Continuous Rotation Keyframes */
+@keyframes rotateStar {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Floating Action Bar */
+.code-action-bar {
+  position: fixed;
+  bottom: 32px;
+  z-index: 100;
+}
+
+.btn-copy {
+  background-color: #222D44;
+  color: #FAF7F5;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(34, 45, 68, 0.15);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-copy:hover {
+  transform: translateY(-2px);
+  background-color: #192132;
+  box-shadow: 0 12px 32px rgba(34, 45, 68, 0.25);
+}

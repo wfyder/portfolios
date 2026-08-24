@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jéssica Oliveira — Epilação Humanizada & Estética</title>
+  <meta name="description"
+    content="Epilação humanizada com cera hidrossolúvel, método espanhol, roll-on e linha egípcia. Atendimento privativo em Salvador, BA.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="images/Logo.png">
+  <link rel="apple-touch-icon" href="images/Logo.png">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- TELA DE LOADING (ESTRELA LINOCUT EM PALETA DO PORTFÓLIO) -->
+  <div id="loading-screen" aria-label="Carregando página">
+    <div class="loader-container-inner">
+      <div class="star-box-loader">
+        <svg class="star-svg-loader" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+          <g class="star-linocut">
+            <!-- Main Solid Woodcut Star Body -->
+            <path class="star-linocut-path" d="
+              M 498,62 
+              L 578,318 
+              L 824,172 
+              L 682,418 
+              L 948,498 
+              L 684,582 
+              L 832,834 
+              L 580,676 
+              L 502,938 
+              L 432,674 
+              L 166,836 
+              L 316,580 
+              L 50,504 
+              L 318,416 
+              L 182,170 
+              L 428,320 
+              Z
+            " />
+
+            <!-- Authentic Linocut Printing Chatter & Edge Fragments -->
+            <g class="star-linocut-chatter" fill="none" stroke-linecap="round">
+              <path d="M 474,136 L 434,318" stroke-width="6" />
+              <path d="M 524,138 L 572,306" stroke-width="5" />
+              <path d="M 466,220 L 452,280" stroke-width="3" />
+
+              <path d="M 618,290 L 802,184" stroke-width="5" />
+              <path d="M 700,402 L 814,212" stroke-width="6" />
+              <path d="M 650,260 L 760,198" stroke-width="3" />
+
+              <path d="M 708,446 L 924,480" stroke-width="6" />
+              <path d="M 706,558 L 926,516" stroke-width="6" />
+              <path d="M 740,436 L 900,466" stroke-width="3" />
+
+              <path d="M 700,600 L 816,804" stroke-width="6" />
+              <path d="M 598,690 L 800,816" stroke-width="5" />
+              <path d="M 630,720 L 760,800" stroke-width="3" />
+
+              <path d="M 522,900 L 568,696" stroke-width="6" />
+              <path d="M 476,900 L 442,696" stroke-width="5" />
+              <path d="M 488,820 L 468,730" stroke-width="3" />
+
+              <path d="M 300,598 L 188,810" stroke-width="6" />
+              <path d="M 412,690 L 194,818" stroke-width="5" />
+              <path d="M 360,720 L 230,800" stroke-width="3" />
+
+              <path d="M 292,558 L 74,520" stroke-width="6" />
+              <path d="M 294,446 L 76,486" stroke-width="6" />
+              <path d="M 260,564 L 100,534" stroke-width="3" />
+
+              <path d="M 300,400 L 196,192" stroke-width="6" />
+              <path d="M 402,308 L 202,188" stroke-width="5" />
+              <path d="M 350,280 L 240,200" stroke-width="3" />
+            </g>
+
+            <!-- Ink Speckles / Woodblock Texture Dots -->
+            <g class="star-linocut-dots">
+              <circle cx="420" cy="700" r="3" />
+              <circle cx="585" cy="305" r="2.5" />
+              <circle cx="160" cy="845" r="2" />
+              <circle cx="835" cy="165" r="2.5" />
+              <circle cx="955" cy="505" r="3" />
+              <circle cx="490" cy="948" r="2" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="loader-brand-box">
+        <span class="loader-brand-name">JÉSSICA OLIVEIRA</span>
+        <span class="loader-brand-sub">EPILAÇÃO HUMANIZADA</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Toggle Checkbox (Pure CSS) -->
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo-link" title="Jéssica Oliveira Epilação">
+        <img src="images/Logo.png" alt="Jéssica Oliveira Epilação" class="brand-logo-img">
+        <div class="brand-logo-text">
+          <span class="brand-name">JÉSSICA OLIVEIRA</span>
+          <span class="brand-sub">EPILAÇÃO</span>
+        </div>
+      </a>
+
+      <label for="menu-toggle" class="hamburger-label" aria-label="Abrir Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" role="navigation">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#tecnicas" class="nav-link">Técnicas</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#atendimento" class="nav-link">Atendimento</a>
+        <a href="#resultados" class="nav-link">Resultados</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://api.whatsapp.com/send/?phone=557191418850" class="btn-aye btn-aye-dark nav-cta-btn"
+          target="_blank" rel="noopener">Agendar horário ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION AYÊ STYLE -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-subtag">EPILAÇÃO HUMANIZADA · SALVADOR, BA</div>
+        <h1 class="hero-title-main">
+          Sua pele com<br>
+          <em class="accent-serif">delicadeza e respeito.</em>
+        </h1>
+        <p class="hero-description-text">
+          Atendimento humanizado com cera hidrossolúvel, método espanhol, roll-on e linha egípcia. Cuidado que preserva
+          sua saúde, ameniza o desconforto e respeita a sua privacidade.
+        </p>
+
+        <div class="hero-actions-group">
+          <a href="https://api.whatsapp.com/send/?phone=557191418850" class="btn-aye btn-aye-dark" target="_blank"
+            rel="noopener">Quero me cuidar ↗</a>
+          <a href="#servicos" class="btn-aye-link">Ver serviços ↓</a>
+        </div>
+
+        <div class="hero-status-badge">
+          <span class="status-dot"></span>
+          ATENDIMENTO HUMANIZADO PRIVATIVO COM HORA MARCADA
+        </div>
+      </div>
+
+      <!-- Real Photo with Circular Stamp -->
+      <div class="hero-photo-container">
+        <div class="hero-photo-frame">
+          <img src="images/WhatsApp Image 2026-07-31 at 17.39.29.jpeg" alt="Jéssica Oliveira especialista em epilação humanizada em Salvador">
+        </div>
+
+        <div class="circular-stamp">
+          <span class="circular-stamp-text">atendimento humanizado</span>
+          <span class="circular-stamp-sub">salvador · ba</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION (01 / SOBRE) -->
+  <section id="sobre" class="about">
+    <div class="container about-grid">
+      <div class="about-quote-box-aye">
+        <blockquote>"Meu objetivo é proporcionar um atendimento confortável, higiênico e respeitoso para cada cliente."
+        </blockquote>
+        <cite>— Jéssica Oliveira D'Epilação</cite>
+
+        <!-- TRAJETÓRIA & FORMAÇÃO -->
+        <div class="experience-timeline">
+          <div class="timeline-header">
+            <span class="timeline-badge-tag">TRAJETÓRIA & FORMAÇÃO</span>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year-badge">Desde 2019</div>
+            <div class="timeline-info">
+              <strong class="timeline-role">Epiladora & Design de Sobrancelhas</strong>
+              <p class="timeline-desc">Atuação especialista em epilação delicada e modelagem de sobrancelhas.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year-badge">2022</div>
+            <div class="timeline-info">
+              <strong class="timeline-role">Terapeuta Naturista</strong>
+              <p class="timeline-desc">Integração de terapias naturais e saúde integrativa da pele.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year-badge">2024</div>
+            <div class="timeline-info">
+              <strong class="timeline-role">Reikiana Nível 1</strong>
+              <p class="timeline-desc">Harmonização energética e profundo relaxamento no atendimento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-number-tag">01 / SOBRE A JÉSSICA</span>
+        <h2 class="section-title-large">
+          Seu corpo é<br>
+          <em class="accent-serif">cuidado e acolhimento.</em>
+        </h2>
+        <p class="about-text-lead">Eu sou Jéssica Oliveira, especialista em epilação, saúde da pele e terapias
+          integrativas.</p>
+        <p class="about-text-body">
+          Meu trabalho nasce do encontro entre técnica apurada, delicadeza e escuta sensível. Como epiladora, terapeuta
+          naturista e reikiana, proporciono uma experiência completa de renovação e tranquilidade.
+        </p>
+        <div class="about-highlights-list">
+          <div class="about-highlight-item">
+            <span class="highlight-bullet">—</span>
+            <span>Epiladora & Designer de Sobrancelha (Desde 2019)</span>
+          </div>
+          <div class="about-highlight-item">
+            <span class="highlight-bullet">—</span>
+            <span>Terapeuta Naturista (2022) & Reikiana Nível 1 (2024)</span>
+          </div>
+          <div class="about-highlight-item">
+            <span class="highlight-bullet">—</span>
+            <span>Atendimento 100% privativo e personalizado</span>
+          </div>
+        </div>
+        <a href="https://api.whatsapp.com/send/?phone=557191418850" class="btn-aye-link" style="margin-top: 24px;"
+          target="_blank" rel="noopener">Agende seu momento no WhatsApp ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNIQUES SECTION (02 / TÉCNICAS) -->
+  <section id="tecnicas" class="techniques-section">
+    <div class="container">
+      <span class="section-number-tag">02 / TÉCNICAS ESPECIALIZADAS</span>
+      <h2 class="section-title-large">
+        Métodos pensados para<br>
+        <em class="accent-serif">cada tipo de pele.</em>
+      </h2>
+      <p class="section-subtitle-editorial">
+        Trabalho com quatro técnicas consagradas para garantir a máxima eficiência com o mínimo de desconforto.
+      </p>
+
+      <div class="techniques-grid">
+        <div class="technique-card">
+          <h3>Cera Hidrossolúvel</h3>
+          <p>Fórmula à base de componentes solúveis em água. Muito mais suave, não agride a pele e é removida com
+            facilidade, trazendo toque aveludado.</p>
+          <span class="technique-badge">Peles Sensíveis</span>
+        </div>
+
+        <div class="technique-card">
+          <h3>Método Espanhol</h3>
+          <p>Aplicação de cera morna nutritiva em grandes camadas que aquecem os poros suavemente, facilitando a remoção
+            dos pelos com menos dor.</p>
+          <span class="technique-badge">Conforto Térmico</span>
+        </div>
+
+        <div class="technique-card">
+          <h3>Sistema Roll-on</h3>
+          <p>Aplicação uniforme e higiênica ideal para áreas maiores como pernas e braços. Proporciona um acabamento
+            rápido, liso e preciso.</p>
+          <span class="technique-badge">Agilidade & Precisão</span>
+        </div>
+
+        <div class="technique-card">
+          <h3>Linha Egípcia</h3>
+          <p>Epilação com fio 100% algodão para regiões sensíveis da face. Ideal para quem usa ácidos faciais ou possui
+            alergia a ceras.</p>
+          <span class="technique-badge">Epilação Facial</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES LIST SECTION (03 / SERVIÇOS) -->
+  <section id="servicos" class="services">
+    <div class="container">
+      <span class="section-number-tag">03 / SERVIÇOS</span>
+      <h2 class="section-title-large">
+        Escolha o seu<br>
+        <em class="accent-serif">momento de cuidado.</em>
+      </h2>
+      <p class="section-subtitle-editorial">
+        Todos os atendimentos contam com ambiente acolhedor e produtos calmantes de primeira linha.
+      </p>
+
+      <div class="services-list-aye">
+        <!-- Service Row 1 -->
+        <div class="service-row-card">
+          <div class="service-num">01</div>
+          <div class="service-info">
+            <h3>Epilação Íntima Humanizada</h3>
+            <p>Procedimento com cera hidrossolúvel ou espanhola com extremo conforto e biossegurança.</p>
+          </div>
+          <div class="service-details-tags">
+            <span class="service-tag-pill">Virilha Completa</span>
+            <span class="service-tag-pill">Virilha Cavada</span>
+            <span class="service-tag-pill">Virilha Simples</span>
+            <span class="service-tag-pill">Pós Calmante</span>
+          </div>
+          <div class="service-action-col">
+            <a href="https://api.whatsapp.com/send/?phone=557191418850" class="btn-aye btn-aye-outline" target="_blank"
+              rel="noopener">Agendar ↗</a>
+          </div>
+        </div>
+
+        <!-- Service Row 2 -->
+        <div class="service-row-card">
+          <div class="service-num">02</div>
+          <div class="service-info">
+            <h3>Epilação Corporal Completa</h3>
+            <p>Métodos Roll-on e Cera Morna de alta hidratação.</p>
+          </div>
+          <div class="service-details-tags">
+            <span class="service-tag-pill">Pernas Inteiras</span>
+            <span class="service-tag-pill">Axilas</span>
+            <span class="service-tag-pill">Braços</span>
+            <span class="service-tag-pill">Meia Perna</span>
+          </div>
+          <div class="service-action-col">
+            <a href="https://api.whatsapp.com/send/?phone=557191418850" class="btn-aye btn-aye-outline" target="_blank"
+              rel="noopener">Agendar ↗</a>
+          </div>
+        </div>
+
+        <!-- Service Row 3 -->
+        <div class="service-row-card">
+          <div class="service-num">03</div>
+          <div class="service-info">
+            <h3>Epilação Facial / Linha Egípcia</h3>
+            <p>Linha 100% algodão para peles delicadas e em tratamento.</p>
+          </div>
+          <div class="service-details-tags">
+            <span class="service-tag-pill">Buço na Linha</span>
+            <span class="service-tag-pill">Design de Sobrancelhas</span>
+            <span class="service-tag-pill">Rosto Completo</span>
+            <span class="service-tag-pill">Buço + Queixo</span>
+          </div>
+          <div class="service-action-col">
+            <a href="https://api.whatsapp.com/send/?phone=557191418850" class="btn-aye btn-aye-outline" target="_blank"
+              rel="noopener">Agendar ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SHOWCASE SECTION (04 / O ATENDIMENTO) -->
+  <section id="atendimento" class="video-section">
+    <div class="container text-center">
+      <span class="section-number-tag">04 / O AMBIENTE & ATENDIMENTO</span>
+      <h2 class="section-title-large">
+        Sinta a atmosfera<br>
+        <em class="accent-serif">do nosso espaço.</em>
+      </h2>
+      <p class="section-subtitle-editorial" style="margin-left: auto; margin-right: auto;">
+        Um ambiente calmo e acolhedor para você desacelerar e renovar suas energias.
+      </p>
+
+      <div class="video-player-box">
+        <video class="minimal-video" autoplay muted loop playsinline controls poster="images/jessica_perfil.jpg"
+          preload="auto">
+          <source src="video/VID-20260729-WA0062.mp4" type="video/mp4">
+          Seu navegador não suporta a reprodução deste vídeo.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS SECTION (05 / RESULTADOS REAIS & MIMOS) -->
+  <section id="resultados" class="results-section">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-number-tag">05 / GALERIA DE RESULTADOS REAIS</span>
+        <h2 class="section-title-large">
+          Transformação &<br>
+          <em class="accent-serif">cuidado nos detalhes.</em>
+        </h2>
+        <p class="section-subtitle-editorial" style="margin-left: auto; margin-right: auto;">
+          Fotos reais de atendimentos e os mimos pós-epilação exclusivos oferecidos às clientes.
+        </p>
+      </div>
+
+      <!-- Comparison 1 -->
+      <h3 class="results-subheading text-center">Epilação de Axilas — Pós Imediato sem Irritação</h3>
+      <div class="results-grid-aye" style="margin-bottom: 48px;">
+        <div class="result-card-aye">
+          <div class="result-card-title">Antes do Procedimento</div>
+          <div class="result-img-box">
+            <img src="images/WhatsApp Image 2026-07-29 at 20.12.25.jpeg" alt="Axila antes da epilação com cera">
+          </div>
+        </div>
+
+        <div class="result-card-aye">
+          <div class="result-card-title">Depois (Pele Lisa & Macia)</div>
+          <div class="result-img-box">
+            <img src="images/WhatsApp Image 2026-07-29 at 20.12.26.jpeg"
+              alt="Axila lisinha e livre de pelos após epilação">
+          </div>
+        </div>
+      </div>
+
+      <!-- Comparison 2 -->
+      <h3 class="results-subheading text-center">Epilação Suave — Cuidado em Peles Sensíveis</h3>
+      <div class="results-grid-aye" style="margin-bottom: 56px;">
+        <div class="result-card-aye">
+          <div class="result-card-title">Antes do Procedimento</div>
+          <div class="result-img-box">
+            <img src="images/WhatsApp Image 2026-07-29 at 20.12.27.jpeg" alt="Axila antes do tratamento">
+          </div>
+        </div>
+
+        <div class="result-card-aye">
+          <div class="result-card-title">Depois (Toque Aveludado)</div>
+          <div class="result-img-box">
+            <img src="images/WhatsApp Image 2026-07-29 at 20.12.27 (1).jpeg" alt="Pele lisinha pós epilação humanizada">
+          </div>
+        </div>
+      </div>
+
+      <!-- Mimos Gallery Grid -->
+      <h3 class="results-subheading text-center">Mimos & Pós-Procedimento Especial</h3>
+      <div class="mimos-gallery-grid">
+        <div class="mimo-card">
+          <img src="images/WhatsApp Image 2026-07-29 at 20.12.27 (2).jpeg"
+            alt="Carinho pós epilação - Aqui seu presente">
+          <div class="mimo-caption">Acabamento com Mimo</div>
+        </div>
+        <div class="mimo-card">
+          <img src="images/WhatsApp Image 2026-07-29 at 20.12.27 (3).jpeg"
+            alt="Mimo delicado borboleta na pele pós-epilação">
+          <div class="mimo-caption">Delicadeza & Autoestima</div>
+        </div>
+        <div class="mimo-card">
+          <img src="images/WhatsApp Image 2026-07-29 at 20.12.27 (4).jpeg" alt="Pele lisinha e limpinha pós-epilação">
+          <div class="mimo-caption">Raspadinha & Limpinha</div>
+        </div>
+        <div class="mimo-card">
+          <img src="images/WhatsApp Image 2026-07-29 at 20.12.28.jpeg" alt="Tá tudo liberado - Pós epilação perfeita">
+          <div class="mimo-caption">Tá Tudo Liberado!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RITUAL / DIFFERENTIALS SECTION (06 / RITUAL) -->
+  <section id="ritual" class="ritual-section">
+    <div class="container">
+      <span class="section-number-tag">06 / PILARES DO ATENDIMENTO</span>
+      <h2 class="section-title-large">
+        Por que escolher o<br>
+        <em class="accent-serif">nosso atendimento?</em>
+      </h2>
+      <p class="section-subtitle-editorial">
+        Cada detalhe é desenhado para proporcionar leveza, higiene rigorosa e acolhimento do início ao fim.
+      </p>
+
+      <div class="ritual-steps-grid">
+        <div class="ritual-step-card">
+          <div class="step-number">01</div>
+          <h4>Ambiente Calmo & Acolhedor</h4>
+          <p>Ambiente tranquilo e preparado com carinho para tornar a sessão um momento de paz.</p>
+        </div>
+
+        <div class="ritual-step-card">
+          <div class="step-number">02</div>
+          <h4>Técnicas Personalizadas</h4>
+          <p>Aplicação da melhor cera ou método adequado para a sensibilidade e característica de cada pele.</p>
+        </div>
+
+        <div class="ritual-step-card">
+          <div class="step-number">03</div>
+          <h4>100% Descartável & Higiênico</h4>
+          <p>Biossegurança total com espátulas, luvas e lençóis descartáveis em cada atendimento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION (07 / FAQ) -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <span class="section-number-tag">07 / DÚVIDAS FREQUENTES</span>
+      <h2 class="section-title-large">
+        Tudo o que você<br>
+        <em class="accent-serif">precisa saber.</em>
+      </h2>
+
+      <div class="faq-wrapper">
+        <details class="faq-item">
+          <summary>Como devo me preparar para a sessão de epilação?</summary>
+          <div class="faq-content">
+            Recomenda-se evitar cremes pesados ou óleos no dia do atendimento e fazer uma esfoliação suave 48 horas
+            antes da epilação. Se puder, traga uma calcinha extra limpa (de algodão ou microfibra) para vestir após a
+            sessão.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Quais técnicas de epilação são utilizadas no estúdio?</summary>
+          <div class="faq-content">
+            Trabalhamos com cera hidrossolúvel (super suave e lavável em água), método espanhol (cera morna elástica),
+            sistema roll-on (rápido e prático) e linha egípcia (fio de algodão para o rosto).
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>O atendimento é realmente individual e com hora marcada?</summary>
+          <div class="faq-content">
+            Sim! O estúdio é privativo, com horário reservado exclusivamente para você, proporcionando um momento de
+            relaxamento completo.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & FOOTER AYÊ STYLE (08 / CONTATO) -->
+  <footer id="contato" class="contact-aye">
+    <div class="container">
+      <div class="contact-aye-header">
+        <span class="section-number-tag" style="color: #F4E8EA; border-color: #F4E8EA;">08 / AGENDA & CONTATO</span>
+        <h2>
+          Sua pele renovada<br>
+          <em class="accent-serif" style="color: #F4E8EA;">começa com um clique.</em>
+        </h2>
+        <p>Estou pronta para te acolher. Clique abaixo para escolher seu horário diretamente no WhatsApp.</p>
+      </div>
+
+      <div class="contact-grid-cards">
+        <a href="https://api.whatsapp.com/send/?phone=557191418850" class="contact-channel-card" target="_blank"
+          rel="noopener">
+          <span class="contact-channel-label">Falar no WhatsApp</span>
+          <span class="contact-channel-value">(71) 99141-8850 ↗</span>
+          <span class="btn-aye-link" style="color: #F4E8EA; border-color: #F4E8EA;">Iniciar conversa no WhatsApp
+            ↗</span>
+        </a>
+
+        <a href="https://www.instagram.com/jessicaoliveiraepilacao/" class="contact-channel-card" target="_blank"
+          rel="noopener">
+          <span class="contact-channel-label">Acompanhar no Instagram</span>
+          <span class="contact-channel-value">@jessicaoliveiraepilacao ↗</span>
+          <span class="btn-aye-link" style="color: #F4E8EA; border-color: #F4E8EA;">Ver posts & novidades ↗</span>
+        </a>
+      </div>
+
+      <div class="footer-aye-bottom">
+        <p>&copy; 2026 Jéssica Oliveira Epilação & Estética · Salvador, BA.</p>
+        <p>Atendimento Humanizado com Respeito & Delicadeza.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Ocultar tela de loading suavemente após o carregamento da página
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('loading-screen');
+      if (loader) {
+        setTimeout(() => {
+          loader.classList.add('fade-out');
+        }, 300);
+      }
+
+      // Garantir reprodução automática sem áudio ao carregar
+      const video = document.querySelector('.minimal-video');
+      if (video) {
+        video.muted = true;
+        video.play().catch(() => { });
+      }
+    });
+
+    // Fechar menu mobile ao clicar em um link de navegação
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const toggle = document.getElementById('menu-toggle');
+        if (toggle) toggle.checked = false;
+      });
+    });
+  </script>
+</body>
+
+</html>

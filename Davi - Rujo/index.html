@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio oficial de Davi Araújo (RUJO) — Fotógrafo, Cinegrafista e Desenvolvedor de Produtos em Salvador, BA. Especialista em cobertura de shows, curtas-metragens, documentários e streetwear autoral.">
+  <meta name="keywords" content="Fotógrafo Salvador, Cinegrafista Salvador, Cobertura de Shows, Collective Runners, No Gueto Existe Arte, Linhas da Vida, A Voz Delas, ReverieeLab, Rujo Fotografia">
+  <meta name="author" content="Davi Araújo (RUJO)">
+  
+  <title>Davi Araújo (RUJO) | Fotografia, Cinegrafia & Design Autoral</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css?v=7">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/images/favicon-rujo.png?v=2">
+  <link rel="shortcut icon" href="assets/images/favicon-rujo.png?v=2">
+  <link rel="apple-touch-icon" sizes="256x256" href="assets/images/favicon-rujo.png?v=2">
+</head>
+<body class="is-loading">
+
+  <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+
+  <div class="motion-cursor" id="motion-cursor" aria-hidden="true">
+    <span class="motion-cursor-label">VER</span>
+  </div>
+
+  <div class="scroll-rail" aria-hidden="true">
+    <span class="scroll-rail-word">SCROLL</span>
+    <span class="scroll-rail-track"><i id="scroll-rail-progress"></i></span>
+    <span class="scroll-rail-index" id="scroll-rail-index">01</span>
+  </div>
+
+  <!-- =========================================================================
+       1. CUSTOM PRELOADER (Photographic Contact Sheet)
+       ========================================================================= -->
+  <div id="preloader" role="status" aria-live="polite" aria-label="Carregando portfólio">
+    <div class="loader-stage">
+      <div class="loader-topline">
+        <span>Arquivo visual — 01</span>
+        <span>Salvador, BA</span>
+      </div>
+
+      <div class="loader-wordmark" aria-hidden="true">
+        <div class="loader-logo-box">
+          <img src="assets/images/logo-black.png" alt="RUJO Logo Background" class="loader-logo-bg">
+          <img src="assets/images/logo-black.png" alt="RUJO Logo Progress" class="loader-logo-fill">
+          <span class="loader-logo-scan"></span>
+        </div>
+      </div>
+
+      <div class="loader-contact-sheet" aria-hidden="true">
+        <div class="loader-sprockets"></div>
+        <div class="loader-film-strip">
+          <figure class="loader-frame frame-01">
+            <img src="assets/images/pdf/page_07_02.jpg" alt="">
+            <figcaption>001 / Rua</figcaption>
+          </figure>
+          <figure class="loader-frame frame-02">
+            <img src="assets/images/pdf/page_12_01.jpg" alt="">
+            <figcaption>002 / Palco</figcaption>
+          </figure>
+          <figure class="loader-frame frame-03">
+            <img src="assets/images/pdf/page_17_03.jpg" alt="">
+            <figcaption>003 / Filme</figcaption>
+          </figure>
+          <figure class="loader-frame frame-04">
+            <img src="assets/images/pdf/page_36_03.jpg" alt="">
+            <figcaption>004 / Processo</figcaption>
+          </figure>
+        </div>
+        <div class="loader-sprockets loader-sprockets-bottom"></div>
+        <span class="loader-develop-line"></span>
+      </div>
+
+      <div class="loader-readout">
+        <span id="preloader-status">Abrindo o arquivo</span>
+        <strong id="preloader-counter">00</strong>
+      </div>
+
+      <div class="loader-track" aria-hidden="true">
+        <div class="loader-track-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="loader-footline">
+        <span>Fotografia</span>
+        <span>Filme</span>
+        <span>Design</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       2. NAVIGATION NAVBAR (Clean & Uncluttered)
+       ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="RUJO - Página Inicial">
+        <span class="viewfinder-bracket">[</span>
+        <img src="assets/images/logo-white.png" alt="RUJO" class="brand-logo-img">
+        <span class="viewfinder-bracket">]</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#sobre" class="nav-link"><span class="nav-link-label" data-label="Quem é Rujo">Quem é Rujo</span></a></li>
+        <li class="nav-item-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="work-menu-toggle" aria-expanded="false" aria-controls="work-dropdown">
+            <span class="nav-link-label" data-label="Trabalhos">Trabalhos</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="dropdown-icon">
+              <path d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" id="work-dropdown">
+            <li><a href="#collective-runners" class="dropdown-item">Collective Runners</a></li>
+            <li><a href="#shows" class="dropdown-item">Shows</a></li>
+            <li><a href="#no-gueto" class="dropdown-item">No Gueto Existe Arte</a></li>
+            <li><a href="#cinema" class="dropdown-item">Curta-Metragens</a></li>
+            <li><a href="#documentarios" class="dropdown-item">Documentários</a></li>
+            <li><a href="#cinegrafias" class="dropdown-item">Cinegrafias</a></li>
+            <li><a href="#reverieelab" class="dropdown-item">ReverieeLab</a></li>
+          </ul>
+        </li>
+        <li><a href="#contato" class="nav-link"><span class="nav-link-label" data-label="Contato">Contato</span></a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-sound-toggle" id="sound-toggle" title="Alternar som do obturador" aria-label="Desativar som do obturador" aria-pressed="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14"/>
+          </svg>
+        </button>
+
+        <a href="#contato" class="btn-primary">
+          Solicitar Orçamento
+        </a>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <!-- =========================================================================
+       3. HERO SECTION (Clean, Bold "RUJO" Focus, No Background Photos)
+       ========================================================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-motion-collage" aria-hidden="true">
+      <figure class="hero-motion-frame frame-a" data-parallax-speed="0.18" data-cursor-strength="10">
+        <img src="assets/images/pdf/page_07_02.jpg" alt="">
+      </figure>
+      <figure class="hero-motion-frame frame-b" data-parallax-speed="0.28" data-cursor-strength="14">
+        <img src="assets/images/pdf/page_12_01.jpg" alt="">
+      </figure>
+      <figure class="hero-motion-frame frame-c" data-parallax-speed="0.12" data-cursor-strength="8">
+        <img src="assets/images/pdf/page_17_03.jpg" alt="">
+      </figure>
+      <figure class="hero-motion-frame frame-d" data-parallax-speed="0.22" data-cursor-strength="12">
+        <img src="assets/images/pdf/page_36_03.jpg" alt="">
+      </figure>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-tag">
+          Fotógrafo • Cinegrafista • Designer
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-title-line">DAVI ARAÚJO</span>
+          <div class="hero-brand-badge">
+            <span class="badge-prefix">//</span>
+            <img src="assets/images/logo-white.png" alt="RUJO" class="hero-logo-img">
+          </div>
+        </h1>
+
+        <div class="hero-subtitle">
+          Salvador, BA — Audiovisual & Moda Autoral
+        </div>
+
+        <p class="hero-description">
+          Documentando a força da cena musical, o movimento das ruas, a periferia de Salvador e desenvolvendo produtos autorais de streetwear.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#collective-runners" class="btn-primary">
+            Explorar Portfólio
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#contato" class="btn-outline">
+            Entrar em Contato
+          </a>
+        </div>
+
+        <dl class="hero-proof" aria-label="Resumo profissional">
+          <div>
+            <dt>Base</dt>
+            <dd>Salvador, BA</dd>
+          </div>
+          <div>
+            <dt>Linguagens</dt>
+            <dd>Foto • Filme • Moda</dd>
+          </div>
+          <div>
+            <dt>Arquivo</dt>
+            <dd>2025 — 2026</dd>
+          </div>
+        </dl>
+
+        <a href="#sobre" class="hero-scroll-cue">
+          <span>Descobrir</span>
+          <i aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="kinetic-ticker" aria-label="Fotografia, cinema, cultura, movimento e moda autoral">
+    <div class="kinetic-ticker-track" aria-hidden="true">
+      <span>Fotografia</span><b>✦</b><span>Cinema</span><b>✦</b><span>Cultura</span><b>✦</b><span>Movimento</span><b>✦</b><span>Moda autoral</span><b>✦</b>
+      <span>Fotografia</span><b>✦</b><span>Cinema</span><b>✦</b><span>Cultura</span><b>✦</b><span>Movimento</span><b>✦</b><span>Moda autoral</span><b>✦</b>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       4. BIOGRAPHY SECTION (Quem é Rujo? & Trajetória — Page 2 of PDF)
+       ========================================================================= -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-image-wrapper">
+          <img src="assets/images/photo_01.jpg" alt="Davi Araújo (RUJO)" class="about-primary-img">
+          <div class="about-gallery-thumbs">
+            <img src="assets/images/photo_02.jpg" alt="Rujo em Set">
+            <img src="assets/images/photo_03.jpg" alt="Rujo Fotografia">
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-header">
+            <div class="section-tag">
+              Biografia & Trajetória — Página 02
+            </div>
+            <h2 class="section-title">QUEM É RUJO?</h2>
+          </div>
+
+          <div class="about-bio-text">
+            <p>
+              <strong>Davi Araújo</strong>, também conhecido artisticamente como <strong>“RUJO”</strong>, é um fotógrafo em desenvolvimento com cerca de 2 anos de experiência. Sua paixão por criar já vem desde pequeno, onde assistia vídeos de funcionamento de câmeras analógicas.
+            </p>
+            <p>
+              Sua jornada na fotografia começou no início de 2025, mas foi apenas na metade do ano que ele conseguiu sua primeira parceria, o <strong>Collective Runners</strong>, no qual se trata de um projeto de corrida com foco em enaltecer os pontos culturais de Salvador. Após esse seu reconhecimento na área, agora ele já fotografa shows, faz coberturas de vídeos e muito mais.
+            </p>
+            <h3 class="about-subhead">TRAJETÓRIA</h3>
+            <p>
+              No período do ano de 2025, Davi Araújo ingressou no curso Tecnólogo de <strong>Design Gráfico pela UNINTER</strong>, e no curso Técnico de <strong>Produção de Áudio e Vídeo pelo CEEP Isaías Alves</strong>. No meio desse ano se tornou fotógrafo do Collective Runners, além de participar de documentários, como: <em>“A voz delas - Por trás das câmeras”</em>, e Curta-metragens nomeados de: <em>“Linhas da vida”</em> e <em>“O Ruído”</em>.
+            </p>
+            <p>
+              No ano de 2026 fez parte da equipe de produção da Sambista <strong>“Karinah”</strong> no carnaval para a realização de um “After-Movie”. Também fez cinegrafia para After-Movie em diversos eventos, sendo alguns deles: <em>“Verão pé na areia”</em> e <em>“Movimento boca de brasa - 9° Edição.”</em>
+            </p>
+          </div>
+
+          <!-- Gear & Specs Sheet -->
+          <div class="gear-spec-grid">
+            <div class="gear-card">
+              <div class="gear-card-header">Fotografia</div>
+              <h5>Câmeras & Lentes</h5>
+              <p>Cobertura de shows, rua e eventos culturais em Salvador.</p>
+            </div>
+
+            <div class="gear-card">
+              <div class="gear-card-header">Cinegrafia</div>
+              <h5>Vídeo & Áudio</h5>
+              <p>Captação de som direto, after-movies e curtas.</p>
+            </div>
+
+            <div class="gear-card">
+              <div class="gear-card-header">Formação</div>
+              <h5>Design & Audiovisual</h5>
+              <p>Design Gráfico (UNINTER) e CEEP Isaías Alves.</p>
+            </div>
+
+            <div class="gear-card">
+              <div class="gear-card-header">Moda Autoral</div>
+              <h5>ReverieeLab</h5>
+              <p>Desenvolvimento de produtos e streetwear autoral.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. SECTION-BASED PORTFOLIO (Trabalhos — Pages 5-36 of PDF)
+       ========================================================================= -->
+  <section class="work-index section" id="trabalhos" aria-labelledby="work-index-title">
+    <div class="container">
+      <div class="work-index-heading reveal">
+        <div>
+          <span class="section-tag">Arquivo selecionado</span>
+          <h2 class="section-title" id="work-index-title">TRABALHOS</h2>
+        </div>
+        <p>Fotografia, cinema, palco e moda reunidos em sete capítulos. Escolha um projeto ou percorra o arquivo completo.</p>
+      </div>
+
+      <nav class="work-index-grid reveal" aria-label="Projetos do portfólio">
+        <a href="#collective-runners"><span>01</span><strong>Collective Runners</strong><small>Fotografia de rua</small></a>
+        <a href="#shows"><span>02</span><strong>Shows</strong><small>Fotografia de palco</small></a>
+        <a href="#no-gueto"><span>03</span><strong>No Gueto Existe Arte</strong><small>Ensaio autoral</small></a>
+        <a href="#cinema"><span>04</span><strong>Linhas da Vida</strong><small>Curta-metragem</small></a>
+        <a href="#documentarios"><span>05</span><strong>A Voz Delas</strong><small>Documentário</small></a>
+        <a href="#cinegrafias"><span>06</span><strong>Cinegrafias</strong><small>After-movies</small></a>
+        <a href="#reverieelab"><span>07</span><strong>ReverieeLab</strong><small>Moda autoral</small></a>
+      </nav>
+    </div>
+  </section>
+  <div id="portfolio-sections-container">
+    <!-- Rendered via JS matching PDF sections -->
+  </div>
+
+  <!-- =========================================================================
+       6. CONTACT & BOOKING SECTION
+       ========================================================================= -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="contact-wrapper reveal">
+        <div class="contact-info">
+          <div class="section-tag">
+            Agendamento & Orçamentos
+          </div>
+          <h3>Vamos Criar Juntos?</h3>
+          <p>Disponível para coberturas de shows, festivais, ensaios autorais, cinegrafias de eventos e direção de arte em Salvador e região.</p>
+
+          <ul class="contact-detail-list">
+            <li class="contact-detail-item">
+              <div class="contact-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div class="contact-detail-text">
+                <span>E-mail Direto</span>
+                <strong>rujophotos@gmail.com</strong>
+              </div>
+            </li>
+
+            <li class="contact-detail-item">
+              <div class="contact-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <div class="contact-detail-text">
+                <span>WhatsApp / Telefone</span>
+                <strong>(71) 99741-0942</strong>
+              </div>
+            </li>
+
+            <li class="contact-detail-item">
+              <div class="contact-icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </div>
+              <div class="contact-detail-text">
+                <span>Instagram</span>
+                <strong>@realrujo | @reverieelab</strong>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Interactive Booking Form -->
+        <form class="contact-form" id="booking-form">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="form-name">Nome Completo *</label>
+              <input type="text" id="form-name" class="form-input" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <label for="form-email">E-mail</label>
+              <input type="email" id="form-email" class="form-input" placeholder="seuemail@exemplo.com">
+            </div>
+          </div>
+
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="form-phone">WhatsApp / Telefone *</label>
+              <input type="tel" id="form-phone" class="form-input" placeholder="(71) 99999-9999" required>
+            </div>
+            <div class="form-group">
+              <label for="form-service">Tipo de Serviço *</label>
+              <select id="form-service" class="form-select" required>
+                <option value="" disabled selected>Selecione um serviço...</option>
+                <option value="Cobertura de Show / Festival">Cobertura de Show / Festival</option>
+                <option value="Ensaio Fotográfico Autoral">Ensaio Fotográfico Autoral</option>
+                <option value="Cinegrafia / After-Movie">Cinegrafia / After-Movie</option>
+                <option value="Produção Still para Cinema">Produção Still para Cinema</option>
+                <option value="Parceria ReverieeLab">Parceria ReverieeLab</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="form-details">Detalhes do Projeto ou Evento</label>
+            <textarea id="form-details" class="form-textarea" placeholder="Descreva a data do evento, local e referências..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary form-submit">
+            Enviar Solicitação via WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- =========================================================================
+       7. LIGHTBOX MODAL (Clean Photo Preview)
+       ========================================================================= -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Visualizador de imagens" aria-hidden="true">
+    <button class="lightbox-close-btn" id="lightbox-close" aria-label="Fechar">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+
+    <button class="lightbox-nav-btn prev" id="lightbox-prev" aria-label="Anterior">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+
+    <button class="lightbox-nav-btn next" id="lightbox-next" aria-label="Próximo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+
+    <div class="lightbox-content">
+      <div class="lightbox-img-wrapper">
+        <img src="" id="lightbox-img" alt="Foto em alta definição">
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       8. FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <div class="footer-brand-container">
+          <img src="assets/images/logo-white.png" alt="RUJO Logo" class="footer-logo-img">
+          <span class="footer-copyright">© 2026 — Davi Araújo</span>
+        </div>
+        <p class="footer-location">Salvador, Bahia, Brasil. Todos os direitos reservados.</p>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="https://instagram.com/realrujo" target="_blank" rel="noopener">@realrujo</a></li>
+        <li><a href="https://instagram.com/reverieelab" target="_blank" rel="noopener">@reverieelab</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <a href="#hero" class="back-to-top" title="Voltar ao topo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/galleryData.js?v=4"></script>
+  <script src="js/main.js?v=6"></script>
+</body>
+</html>

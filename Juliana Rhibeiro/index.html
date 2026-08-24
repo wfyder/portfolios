@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juliana Rhibeiro — Comunicação, Desenvolvimento Humano & Neurociência</title>
+  <meta name="description" content="Ajudo pessoas a compreenderem seus padrões emocionais, desenvolverem inteligência emocional e melhorarem seus relacionamentos por meio de uma abordagem integrativa.">
+  
+  <!-- Favicon / Ícone do Site -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="shortcut icon" href="favicon.svg">
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       TELA DE LOADING (PRELOADER ESTRELA LINOCUT)
+       ========================================================================== -->
+  <div id="preloader" class="preloader" aria-hidden="false">
+    <div class="preloader-content">
+      <div class="preloader-star-box">
+        <svg class="preloader-star-svg" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg">
+          <g class="star-linocut">
+            <!-- Corpo Principal da Estrela Xilogravura -->
+            <path class="star-body" d="
+              M 498,62 
+              L 578,318 
+              L 824,172 
+              L 682,418 
+              L 948,498 
+              L 684,582 
+              L 832,834 
+              L 580,676 
+              L 502,938 
+              L 432,674 
+              L 166,836 
+              L 316,580 
+              L 50,504 
+              L 318,416 
+              L 182,170 
+              L 428,320 
+              Z
+            " />
+
+            <!-- Texturas e Linhas Paralelas de Xilogravura nas Bordas -->
+            <g class="star-chatter" fill="none" stroke-linecap="round">
+              <!-- Top Point -->
+              <path d="M 474,136 L 434,318" stroke-width="6" />
+              <path d="M 524,138 L 572,306" stroke-width="5" />
+              <path d="M 466,220 L 452,280" stroke-width="3" />
+
+              <!-- Top-Right Point -->
+              <path d="M 618,290 L 802,184" stroke-width="5" />
+              <path d="M 700,402 L 814,212" stroke-width="6" />
+              <path d="M 650,260 L 760,198" stroke-width="3" />
+
+              <!-- Right Point -->
+              <path d="M 708,446 L 924,480" stroke-width="6" />
+              <path d="M 706,558 L 926,516" stroke-width="6" />
+              <path d="M 740,436 L 900,466" stroke-width="3" />
+
+              <!-- Bottom-Right Point -->
+              <path d="M 700,600 L 816,804" stroke-width="6" />
+              <path d="M 598,690 L 800,816" stroke-width="5" />
+              <path d="M 630,720 L 760,800" stroke-width="3" />
+
+              <!-- Bottom Point -->
+              <path d="M 522,900 L 568,696" stroke-width="6" />
+              <path d="M 476,900 L 442,696" stroke-width="5" />
+              <path d="M 488,820 L 468,730" stroke-width="3" />
+
+              <!-- Bottom-Left Point -->
+              <path d="M 300,598 L 188,810" stroke-width="6" />
+              <path d="M 412,690 L 194,818" stroke-width="5" />
+              <path d="M 360,720 L 230,800" stroke-width="3" />
+
+              <!-- Left Point -->
+              <path d="M 292,558 L 74,520" stroke-width="6" />
+              <path d="M 294,446 L 76,486" stroke-width="6" />
+              <path d="M 260,564 L 100,534" stroke-width="3" />
+
+              <!-- Top-Left Point -->
+              <path d="M 300,400 L 196,192" stroke-width="6" />
+              <path d="M 402,308 L 202,188" stroke-width="5" />
+              <path d="M 350,280 L 240,200" stroke-width="3" />
+            </g>
+
+            <!-- Pingos e Texturas de Tinta Xilogravura -->
+            <g class="star-dots">
+              <circle cx="420" cy="700" r="3" />
+              <circle cx="585" cy="305" r="2.5" />
+              <circle cx="160" cy="845" r="2" />
+              <circle cx="835" cy="165" r="2.5" />
+              <circle cx="955" cy="505" r="3" />
+              <circle cx="490" cy="948" r="2" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="preloader-brand-name">
+        <span class="preloader-name">Juliana <span>Rhibeiro</span></span>
+        <span class="preloader-sub">Neurociência & Comunicação</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       CABECALHO & NAVEGACAO
+       ========================================================================== -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo" aria-label="Juliana Rhibeiro">
+        <div class="logo-badge">J</div>
+        <div class="logo-text">
+          <span class="logo-name">Juliana <span>Rhibeiro</span></span>
+          <span class="logo-sub">Neurociência & Comunicação</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#metodologia" class="nav-link">Metodologia</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li class="nav-mobile-action">
+            <button class="btn-primary" onclick="sendWhatsAppMessage('Consulta Geral')">
+              <span>Agendar Consulta</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-header" onclick="sendWhatsAppMessage('Consulta Geral')">
+          <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2z"/></svg>
+          <span class="btn-header-label">Agendar</span>
+        </button>
+
+        <div class="mobile-toggle" id="mobileToggle" aria-label="Menu Mobile">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badges">
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Comunicação Assertiva</span>
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Neurociência Aplicada</span>
+          <span class="hero-badge"><span class="hero-badge-dot"></span> Desenvolvimento Humano</span>
+        </div>
+
+        <!-- Card Ebook Clareza nas Relações -->
+        <div class="hero-ebook-card">
+          <div class="hero-ebook-header">
+            <span class="hero-ebook-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+              Ebook em Destaque
+            </span>
+            <span class="hero-ebook-platform">Disponível na Hotmart</span>
+          </div>
+          <div class="hero-ebook-content">
+            <h3 class="hero-ebook-title">Clareza nas Relações e o despertar da consciência</h3>
+            <p class="hero-ebook-subtitle">Estratégias Baseadas em Neurociência</p>
+          </div>
+          <a href="https://hotmart.com/pt-br/marketplace/produtos/clareza-nas-relacoes-e-o-despertar-da-consciencia-estrategias-baseadas-em-neurociencia/N103314747O" target="_blank" rel="noopener noreferrer" class="hero-ebook-btn">
+            <span>Garantir Meu Ebook</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+        </div>
+
+        <h1 class="hero-title">
+          Compreenda seus <em>padrões emocionais</em> e transforme seus relacionamentos.
+        </h1>
+
+        <p class="hero-description">
+          Ajudo pessoas a compreenderem seus padrões emocionais, desenvolverem inteligência emocional e melhorarem seus relacionamentos por meio de uma abordagem que integra comunicação, neurociência e desenvolvimento humano.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="sendWhatsAppMessage('Agendamento Inicial')">
+            <span>Iniciar Atendimento</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <a href="#servicos" class="btn-secondary">Conhecer Serviços</a>
+        </div>
+      </div>
+
+      <!-- Mídia 1 (Hero Portrait Spotlight) -->
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="midias/WhatsApp Image 2026-08-04 at 00.11.40.jpeg" alt="Juliana Rhibeiro - Especialista em Comunicação e Neurociência" loading="eager">
+        </div>
+        
+        <!-- Stamp Rotativo Editorial -->
+        <div class="hero-stamp">
+          <svg class="stamp-svg" viewBox="0 0 160 160">
+            <path id="textPath" d="M 80, 80 m -60, 0 a 60,60 0 1,1 120,0 a 60,60 0 1,1 -120,0" fill="none"/>
+            <text font-size="10.5" font-family="Montserrat" font-weight="600" fill="#0D3B3E" letter-spacing="3.5">
+              <textPath href="#textPath">
+                • JULIANA RHIBEIRO • NEUROCIÊNCIA
+              </textPath>
+            </text>
+          </svg>
+          <div class="stamp-center">JR</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MARQUEE CONTINUO (TICKER INFINTIO)
+       ========================================================================== -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item">
+        <span>INTELIGÊNCIA EMOCIONAL</span><span class="marquee-bullet">•</span>
+        <span>NEUROCIÊNCIA APLICADA</span><span class="marquee-bullet">•</span>
+        <span>COMUNICAÇÃO ASSERTIVA</span><span class="marquee-bullet">•</span>
+        <span>MEDIAÇÃO DE CONFLITOS</span><span class="marquee-bullet">•</span>
+        <span>DESENVOLVIMENTO HUMANO</span><span class="marquee-bullet">•</span>
+        <span>CLAREZA & AUTOCONHECIMENTO</span><span class="marquee-bullet">•</span>
+      </div>
+      <div class="marquee-item">
+        <span>INTELIGÊNCIA EMOCIONAL</span><span class="marquee-bullet">•</span>
+        <span>NEUROCIÊNCIA APLICADA</span><span class="marquee-bullet">•</span>
+        <span>COMUNICAÇÃO ASSERTIVA</span><span class="marquee-bullet">•</span>
+        <span>MEDIAÇÃO DE CONFLITOS</span><span class="marquee-bullet">•</span>
+        <span>DESENVOLVIMENTO HUMANO</span><span class="marquee-bullet">•</span>
+        <span>CLAREZA & AUTOCONHECIMENTO</span><span class="marquee-bullet">•</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SECAO 01: SOBRE MIM
+       ========================================================================== -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <!-- Mídia 2 (Landscape Banner Feature) -->
+      <div class="about-banner">
+        <img src="midias/WhatsApp Image 2026-08-04 at 00.11.40 (2).jpeg" alt="Juliana Rhibeiro - Presença & Desenvolvimento" loading="lazy">
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <span class="section-kicker">01 // SOBRE A ESPECIALISTA</span>
+          <h2 class="about-headline">
+            Juliana Rhibeiro é <em>Especialista em Desenvolvimento Humano</em>, Comunicação e Neurociência Aplicada.
+          </h2>
+        </div>
+
+        <div class="about-text">
+          <p>
+            Com uma trajetória focada no comportamento humano, ajudo indivíduos e equipes a desatarem nós emocionais e construírem pontes de diálogo consciente.
+          </p>
+          <p>
+            Integrando os pilares da <strong>Neurociência</strong> à prática da <strong>Comunicação Assertiva</strong>, minhas mentorias e atendimentos proporcionam ferramentas reais para identificar gatilhos, regular o sistema emocional e ressignificar dinâmicas relacionais.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Personalizado</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Online</span>
+              <span class="stat-label">Global & Prático</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Ciência</span>
+              <span class="stat-label">& Empatia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 02: SERVICOS OFERECIDOS
+       ========================================================================== -->
+  <section class="services" id="servicos">
+    <div class="container">
+      <div class="services-header">
+        <span class="section-kicker">02 // SERVIÇOS & ATUAÇÃO</span>
+        <h2 class="section-title">
+          Abordagens sob medida para a sua <em>evolução pessoal e profissional</em>.
+        </h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Serviço 1 -->
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-number">01</span>
+            <div class="service-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Atendimentos Individuais de Clareza</h3>
+            <p class="service-desc">
+              Sessões online focadas no mapeamento dos seus padrões comportamentais, regulação emocional e tomada de decisão consciente.
+            </p>
+          </div>
+          <div class="service-footer">
+            <button class="btn-service-action" onclick="sendWhatsAppMessage('Atendimentos Individuais de Clareza')">
+              <span>Agendar Sessão</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Serviço 2 -->
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-number">02</span>
+            <div class="service-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Mentorias</h3>
+            <p class="service-desc">
+              Acompanhamento contínuo para o desenvolvimento da inteligência emocional, liderança empática e comunicação assertiva.
+            </p>
+          </div>
+          <div class="service-footer">
+            <button class="btn-service-action" onclick="sendWhatsAppMessage('Mentorias')">
+              <span>Saber Mais</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Serviço 3 -->
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-number">03</span>
+            <div class="service-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z"/></svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Palestras</h3>
+            <p class="service-desc">
+              Apresentações dinâmicas e inspiradoras que conectam neurociência e desenvolvimento humano para públicos corporativos e eventos.
+            </p>
+          </div>
+          <div class="service-footer">
+            <button class="btn-service-action" onclick="sendWhatsAppMessage('Palestras')">
+              <span>Solicitar Proposta</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Serviço 4 -->
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-number">04</span>
+            <div class="service-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Treinamentos</h3>
+            <p class="service-desc">
+              Imersões e workshops práticos para capacitação em comunicação não-violenta, gestão de inteligência emocional e sinergia de equipes.
+            </p>
+          </div>
+          <div class="service-footer">
+            <button class="btn-service-action" onclick="sendWhatsAppMessage('Treinamentos')">
+              <span>Agendar Treinamento</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Serviço 5 -->
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-number">05</span>
+            <div class="service-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Mediação de Conflitos</h3>
+            <p class="service-desc">
+              Intervenções estratégicas e imparciais baseadas em escuta ativa e neurociência para pacificar ruídos e alinhar interesses interpessoais.
+            </p>
+          </div>
+          <div class="service-footer">
+            <button class="btn-service-action" onclick="sendWhatsAppMessage('Mediação de Conflitos')">
+              <span>Consultar Aplicação</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Serviço 6 -->
+        <article class="service-card">
+          <div class="service-top">
+            <span class="service-number">06</span>
+            <div class="service-icon">
+              <svg fill="none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            </div>
+          </div>
+          <div>
+            <h3 class="service-title">Cursos, E-books & Conteúdos</h3>
+            <p class="service-desc">
+              Ebook <strong>Clareza nas Relações e o despertar da consciência: Estratégias Baseadas em Neurociência</strong> e materiais educativos autorais.
+            </p>
+          </div>
+          <div class="service-footer">
+            <a href="https://hotmart.com/pt-br/marketplace/produtos/clareza-nas-relacoes-e-o-despertar-da-consciencia-estrategias-baseadas-em-neurociencia/N103314747O" target="_blank" rel="noopener noreferrer" class="btn-service-action" style="text-decoration: none;">
+              <span>Adquirir Ebook na Hotmart</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 03: METODOLOGIA INTEGRATIVA (AZUL-PETROLEO ESCURO)
+       ========================================================================== -->
+  <section class="methodology" id="metodologia">
+    <div class="container methodology-grid">
+      <div>
+        <span class="section-kicker methodology-kicker">03 // ABORDAGEM CIENTÍFICA & HUMANA</span>
+        <h2 class="section-title methodology-title">
+          A tríade que impulsiona sua <em>transformação real</em>.
+        </h2>
+        <p style="color: var(--color-text-light); opacity: 0.9; margin-bottom: 24px;">
+          Nenhuma mudança sustentável acontece sem a combinação equilibrada entre o entendimento biológico do cérebro, a clareza da fala e o desenvolvimento interior.
+        </p>
+
+        <div class="pillars-list">
+          <div class="pillar-item">
+            <div class="pillar-header">
+              <span class="pillar-badge">01</span>
+              <h3 class="pillar-name">Neurociência Aplicada</h3>
+            </div>
+            <p class="pillar-desc">
+              Entendimento dos mecanismos neurais de estresse, respostas de defesa e reconfiguração de hábitos comportamentais.
+            </p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-header">
+              <span class="pillar-badge">02</span>
+              <h3 class="pillar-name">Comunicação Assertiva</h3>
+            </div>
+            <p class="pillar-desc">
+              Expressão clara de necessidades, escuta empática e eliminação de ruídos que desgastam relações pessoais e profissionais.
+            </p>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-header">
+              <span class="pillar-badge">03</span>
+              <h3 class="pillar-name">Desenvolvimento Humano</h3>
+            </div>
+            <p class="pillar-desc">
+              Cultivo da inteligência emocional, alinhamento de valores pessoais e fortalecimento da maturidade interpessoal.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mídia / Vídeo de Apresentação e Metodologia em Formato Real (9:16) -->
+      <div class="methodology-image">
+        <video class="portrait-video-player" src="midias/WhatsApp Video 2026-08-04 at 00.12.01.mp4" controls poster="midias/WhatsApp Image 2026-08-04 at 00.11.41 (1).jpeg" playsinline></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 04: GALERIA VISUAL
+       ========================================================================== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="gallery-header">
+        <span class="section-kicker">04 // GALERIA VISUAL</span>
+        <h2 class="section-title">
+          Momentos de <em>conexão e presença</em>.
+        </h2>
+        <p style="color: var(--color-text-muted);">
+          Clique em qualquer imagem para expandir em alta resolução.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Mídia 4 (Gallery 1) -->
+        <div class="gallery-item tall" data-src="midias/WhatsApp Image 2026-08-04 at 00.11.41.jpeg">
+          <img src="midias/WhatsApp Image 2026-08-04 at 00.11.41.jpeg" alt="Juliana Rhibeiro" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mídia 5 (Gallery 2) -->
+        <div class="gallery-item normal" data-src="midias/WhatsApp Image 2026-08-04 at 00.11.40 (1).jpeg">
+          <img src="midias/WhatsApp Image 2026-08-04 at 00.11.40 (1).jpeg" alt="Juliana Rhibeiro" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mídia 6 (Gallery 3 - Foto de Palestras) -->
+        <div class="gallery-item normal" data-src="midias/WhatsApp Image 2026-08-03 at 23.59.37.jpeg">
+          <img src="midias/WhatsApp Image 2026-08-03 at 23.59.37.jpeg" alt="Juliana Rhibeiro" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mídia 7 (Gallery 4 - Podcast) -->
+        <div class="gallery-item tall" data-src="midias/juliana-podcast.jpg">
+          <img src="midias/juliana-podcast.jpg" alt="Juliana Rhibeiro - Podcast & Entrevista" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mídia 8 (Gallery 5 - Palestra) -->
+        <div class="gallery-item normal" data-src="midias/juliana-palestra.jpg">
+          <img src="midias/juliana-palestra.jpg" alt="Juliana Rhibeiro - Palestra & Comunicação" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mídia 9 (Gallery 6) -->
+        <div class="gallery-item normal" data-src="midias/WhatsApp Image 2026-08-03 at 23.59.39.jpeg">
+          <img src="midias/WhatsApp Image 2026-08-03 at 23.59.39.jpeg" alt="Juliana Rhibeiro" loading="lazy">
+          <div class="gallery-overlay">
+            <div class="gallery-icon-zoom">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SECAO 05: CONTATO & AGENDAMENTO
+       ========================================================================== -->
+  <section class="contact" id="contato">
+    <div class="container">
+      <div class="contact-card-box">
+        <div class="contact-info-side">
+          <span class="section-kicker">05 // CONTATO & AGENDAMENTOS</span>
+          <h2 class="section-title">
+            Vamos iniciar sua jornada de <em>transformação</em>?
+          </h2>
+          <p style="color: var(--color-text-muted); font-size: 1.05rem;">
+            Entre em contato direto pelo WhatsApp para consultar horários disponíveis, palestras ou atendimentos individuais de clareza.
+          </p>
+
+          <div class="contact-channels">
+            <a href="https://wa.me/5571981470206" target="_blank" class="channel-btn" aria-label="Enviar mensagem no WhatsApp">
+              <div class="channel-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2z"/></svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">WhatsApp Direto</span>
+                <span class="channel-val">(71) 98147-0206</span>
+              </div>
+            </a>
+
+            <a href="https://instagram.com/comunicajuh" target="_blank" class="channel-btn" aria-label="Acessar perfil no Instagram">
+              <div class="channel-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div class="channel-details">
+                <span class="channel-label">Instagram Oficial</span>
+                <span class="channel-val">@comunicajuh</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mídia 10 (Contact Card Image) -->
+        <div class="contact-media-side">
+          <img src="midias/WhatsApp Image 2026-08-03 at 23.59.41.jpeg" alt="Juliana Rhibeiro - Contato e Agendamento" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LIGHTBOX MODAL (VISUALIZADOR DE GALERIA)
+       ========================================================================== -->
+  <div class="lightbox" id="lightboxModal" role="dialog" aria-label="Visualizador de Fotos">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar galeria">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">&#10094;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Próxima foto">&#10095;</button>
+    
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Ampliação de mídia">
+      <video id="lightboxVideo" controls style="display:none; max-width:100%; max-height:80vh; border-radius:12px; box-shadow:0 10px 40px rgba(0,0,0,0.5);"></video>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       RODAPE (FOOTER)
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">
+          Juliana <span>Rhibeiro</span>
+        </div>
+
+        <a href="#inicio" class="back-to-top">
+          <span>Voltar ao topo</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Juliana Rhibeiro. Todos os direitos reservados. Comunicação, Neurociência & Desenvolvimento Humano.</p>
+        <p>Instagram: @comunicajuh | WhatsApp: (71) 98147-0206</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Principal -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <!-- Organic Leaf Branch Accent -->
+  <path d="M100 550 C 200 450, 320 300, 480 50" stroke="rgba(238, 145, 0, 0.3)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Leaf 1 Top -->
+  <path d="M480 50 C 530 30, 570 70, 540 120 C 500 110, 470 80, 480 50 Z" fill="rgba(251, 194, 27, 0.12)" stroke="rgba(238, 145, 0, 0.25)" stroke-width="2"/>
+  <!-- Leaf 2 Left -->
+  <path d="M400 150 C 330 110, 300 160, 340 210 C 370 190, 400 180, 400 150 Z" fill="rgba(251, 194, 27, 0.1)" stroke="rgba(238, 145, 0, 0.22)" stroke-width="2"/>
+  <!-- Leaf 3 Right -->
+  <path d="M360 230 C 440 200, 470 250, 420 300 C 390 280, 370 260, 360 230 Z" fill="rgba(251, 194, 27, 0.1)" stroke="rgba(238, 145, 0, 0.22)" stroke-width="2"/>
+  <!-- Leaf 4 Left -->
+  <path d="M280 320 C 200 290, 180 350, 230 390 C 260 370, 270 350, 280 320 Z" fill="rgba(251, 194, 27, 0.1)" stroke="rgba(238, 145, 0, 0.22)" stroke-width="2"/>
+  <!-- Leaf 5 Right -->
+  <path d="M220 400 C 300 380, 320 440, 270 470 C 240 450, 230 430, 220 400 Z" fill="rgba(251, 194, 27, 0.08)" stroke="rgba(238, 145, 0, 0.18)" stroke-width="2"/>
+</svg>
